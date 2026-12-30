@@ -1,14 +1,15 @@
 ## Hi, I'm Marcio 👋
 
-**Senior full-stack & mobile engineer (8+ years).** I ship production-ready MVPs and features fast using AI-assisted development.
+**Senior engineer (8+ years).** I build AI agents that work inside real business systems (ERP, CRM, WhatsApp) and ship the full-stack around them.
 
 📍 Brazil (UTC-3), almost full overlap with US East Coast hours · 💬 Async-first, clear written communication
 
 ### What I do
 
+- **AI agents and copilots inside real systems**: connected to ERP, CRM, internal APIs and WhatsApp, with permissions, logs and human approval
+- **Production-readiness audits for AI-built apps** (Lovable, Bolt, Cursor, Claude Code): a written report with a prioritized fix list
 - **MVPs in 4–8 weeks**: web + mobile, from idea to launch
 - **Fractional senior engineer**: 20–40 h/week, embedded in your team
-- **AI/LLM integration**: chat, agents, RAG and automation inside existing products
 
 ### Stack
 

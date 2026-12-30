@@ -7,7 +7,7 @@
 ### What I do
 
 - **AI agents and copilots inside real systems**: connected to ERP, CRM, internal APIs and WhatsApp, with permissions, logs and human approval
-- **Production-readiness audits for AI-built apps** (Lovable, Bolt, Cursor, Claude Code): a written report with a prioritized fix list
+- **Production-readiness audits for AI-built apps** (Lovable, Bolt, Cursor, Claude Code): a written report with a prioritized fix list. [See a complete sample](https://github.com/marciodacko/ai-app-audit-sample)
 - **MVPs in 4–8 weeks**: web + mobile, from idea to launch
 - **Fractional senior engineer**: 20–40 h/week, embedded in your team
 
@@ -25,7 +25,7 @@
 
 ### About this profile
 
-Most of my work is client work and lives in private repositories, which is why the contribution graph is busy and the public repo list is short. Public showcase projects are on the way.
+Most of my work is client work and lives in private repositories, which is why the contribution graph is busy and the public repo list is short. The first public showcase is [ai-app-audit-sample](https://github.com/marciodacko/ai-app-audit-sample): a sample audit of an AI-built app, with the 36-page report, the tests that prove each finding, and each fix in its own commit.
 
 ### Let's work together
 
